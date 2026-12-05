@@ -73,8 +73,14 @@ Ethernet | type(1) seq(2) user(8) len(1) | payload
 ## Demo
 - Video: https://drive.google.com/file/d/1X--jAFzxuwacBeHU-MprZ-i4LMpNIUAk/view?usp=sharing
 - Screenshots: 
-	![Both chat terminals](screenshots/echat%20convo.png)
-	![Wireshark frame detail](screenshots/echat%20wshark.png)
+	![Both chat terminals]
+	<img width="1364" height="716" alt="echat convo" src="https://github.com/user-attachments/assets/c5483a3f-254e-4e1b-b580-0fd556c92f64" />
+	
+	![Wireshark frame detail]
+	<img width="1364" height="721" alt="echat wshark" src="https://github.com/user-attachments/assets/da23cb7a-ed8e-4262-b2f8-355eab3b2ad0" />
+
+
+
 
 ## References
 - Scapy documentation: https://scapy.readthedocs.io
